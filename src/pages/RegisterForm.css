@@ -1,0 +1,40 @@
+.register-card {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.register-card input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.register-card button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+.register-card button:hover {
+    background: var(--primary-hover);
+}
+
+.register-card .error {
+    color: #ef4444;
+    margin-bottom: 8px;
+}
+
+.register-card .success {
+    color: #10b981;
+    margin-bottom: 8px;
+}

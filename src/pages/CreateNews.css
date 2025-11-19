@@ -1,0 +1,36 @@
+.form-card {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form-card input[type="text"],
+.form-card input[type="file"],
+.form-card textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.form-card button {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+}
+
+.form-card button:hover {
+    background: var(--primary-hover);
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: 0.9rem;
+}

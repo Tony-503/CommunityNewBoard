@@ -1,0 +1,121 @@
+/* Base card styles shared across the site */
+.edit-card,
+.edit-news-container {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 20px;
+    background: var(--card, #ffffff);
+    border-radius: var(--radius, 8px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    font-family: Inter, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Form header/title */
+.edit-news-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+.edit-news-title{
+    margin:0;
+    font-size:2.4rem;
+    color:#ffffff;
+}
+
+/* Ensure inputs/textarea inside either card/container are full width */
+.edit-card input,
+.edit-card textarea,
+.edit-news-container input,
+.edit-news-container textarea {
+    width:100%;
+    padding:10px;
+    border:1px solid var(--input-border, #e3e7ee);
+    border-radius:6px;
+    font-size:0.95rem;
+    resize:vertical;
+    background:#fafafa;
+}
+
+/* Layout specific to the edit news form */
+.edit-news-form{
+    display:grid;
+    grid-template-columns:1fr 320px;
+    gap:28px;
+    align-items:start;
+}
+.form-left{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+.form-row{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+label.input-label{
+    font-size:0.9rem;
+    color:#ffffff;
+}
+textarea{
+    min-height:140px;
+}
+
+.file-input{
+    padding:8px;
+    border:1px dashed #d7dbe0;
+    border-radius:6px;
+    background:#fff;
+    cursor:pointer;
+}
+
+/* Preview box */
+.preview{
+    border:1px solid #eef2f7;
+    border-radius:6px;
+    padding:10px;
+    background:#fbfdff;
+    text-align:center;
+}
+.preview img{
+    max-width:100%;
+    height:auto;
+    border-radius:4px;
+}
+
+/* Actions / buttons */
+.form-actions{
+    display:flex;
+    gap:10px;
+    margin-top:8px;
+}
+.btn{
+    padding:10px 14px;
+    border-radius:6px;
+    border:0;
+    cursor:pointer;
+    font-weight:600;
+}
+.btn.primary{
+    background:#0b6ef6;
+    color:white;
+}
+.btn.ghost{
+    background:transparent;
+    border:1px solid #d6dbe6;
+    color:#0b6ef6;
+}
+
+/* Small helper card utilities kept for compatibility */
+.edit-card {
+    /* keep a smaller max-width override for contexts that use .edit-card alone */
+    max-width: 800px;
+}
+
+/* Responsive */
+@media (max-width:800px){
+    .edit-news-form{
+        grid-template-columns:1fr;
+    }
+}
